@@ -1,0 +1,152 @@
+[
+  {
+    "en": "Hardy",
+    "it": "Ardita",
+    "inc": "None",
+    "dec": "None"
+  },
+  {
+    "en": "Lonely",
+    "it": "Schiva",
+    "inc": "Atk",
+    "dec": "Def"
+  },
+  {
+    "en": "Adamant",
+    "it": "Decisa",
+    "inc": "Atk",
+    "dec": "SpA"
+  },
+  {
+    "en": "Naughty",
+    "it": "Birbona",
+    "inc": "Atk",
+    "dec": "SpD"
+  },
+  {
+    "en": "Brave",
+    "it": "Audace",
+    "inc": "Atk",
+    "dec": "Spe"
+  },
+  {
+    "en": "Bold",
+    "it": "Sicura",
+    "inc": "Def",
+    "dec": "Atk"
+  },
+  {
+    "en": "Docile",
+    "it": "Docile",
+    "inc": "None",
+    "dec": "None"
+  },
+  {
+    "en": "Impish",
+    "it": "Scaltra",
+    "inc": "Def",
+    "dec": "SpA"
+  },
+  {
+    "en": "Lax",
+    "it": "Fiacca",
+    "inc": "Def",
+    "dec": "SpD"
+  },
+  {
+    "en": "Relaxed",
+    "it": "Placida",
+    "inc": "Def",
+    "dec": "Spe"
+  },
+  {
+    "en": "Modest",
+    "it": "Modesta",
+    "inc": "SpA",
+    "dec": "Atk"
+  },
+  {
+    "en": "Mild",
+    "it": "Mite",
+    "inc": "SpA",
+    "dec": "Def"
+  },
+  {
+    "en": "Bashful",
+    "it": "Ritrosa",
+    "inc": "None",
+    "dec": "None"
+  },
+  {
+    "en": "Rash",
+    "it": "Ardente",
+    "inc": "SpA",
+    "dec": "SpD"
+  },
+  {
+    "en": "Quiet",
+    "inc": "SpA",
+    "dec": "Spe",
+    "it": "Quieta"
+  },
+  {
+    "en": "Calm",
+    "it": "Calma",
+    "inc": "SpD",
+    "dec": "Atk"
+  },
+  {
+    "en": "Gentle",
+    "it": "Gentile",
+    "inc": "SpD",
+    "dec": "Def"
+  },
+  {
+    "en": "Careful",
+    "it": "Cauta",
+    "inc": "SpD",
+    "dec": "SpA"
+  },
+  {
+    "en": "Quirky",
+    "it": "Bizzarra",
+    "inc": "None",
+    "dec": "None"
+  },
+  {
+    "en": "Sassy",
+    "it": "Vivace",
+    "inc": "SpD",
+    "dec": "Spe"
+  },
+  {
+    "en": "Timid",
+    "it": "Timida",
+    "inc": "Spe",
+    "dec": "Atk"
+  },
+  {
+    "en": "Hasty",
+    "it": "Lesta",
+    "inc": "Spe",
+    "dec": "Def"
+  },
+  {
+    "en": "Jolly",
+    "it": "Allegra",
+    "inc": "Spe",
+    "dec": "SpA"
+  },
+  {
+    "en": "Naive",
+    "it": "Ingenua",
+    "inc": "Spe",
+    "dec": "SpD"
+  },
+  {
+    "en": "Serious",
+    "it": "Seria",
+    "inc": "None",
+    "dec": "None"
+  }
+]

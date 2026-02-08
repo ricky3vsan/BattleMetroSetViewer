@@ -1,0 +1,299 @@
+[EXACT] Affarista e Segretaria -> Comodo: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Affarista e Segretaria -> Uranio: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Affarista e Segretaria -> Rodrigo: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Affarista e Segretaria -> Alonso: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Affarista e Segretaria -> Naide: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Affarista e Segretaria -> Fledia: pool_5 (Wiki:38, Smogon:38)
+[SUPERSET] Affarista e Segretaria -> Eddi: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Affarista e Segretaria -> Yuri: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Affarista e Segretaria -> Ortilia: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Affarista e Segretaria -> Milena: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Affarista e Segretaria -> Lotis: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Affarista e Segretaria -> Vanno: pool_7 (Wiki:88, Smogon:88)
+[SUPERSET] Affarista e Segretaria -> Barzio: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Affarista e Segretaria -> Raulino: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Affarista e Segretaria -> America: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Affarista e Segretaria -> Basilia: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Allevapokémon -> Gamede: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Allevapokémon -> Rovildo: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Allevapokémon -> Ormiste: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Allevapokémon -> Emira: pool_5 (Wiki:38, Smogon:38)
+[SUPERSET] Allevapokémon -> Sosio: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Allevapokémon -> Vettore: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Allevapokémon -> Annita: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Allevapokémon -> Pisana: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Allevapokémon -> Erennio: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Allevapokémon -> Telmo: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Allevapokémon -> Ella: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Allevapokémon -> Demia: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Artista -> Aristo: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Artista -> Olerio: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Artista -> Uberto: pool_5 (Wiki:38, Smogon:38)
+[SUPERSET] Artista -> Lorenzo: pool_14 (Wiki:12, Smogon:11) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Artista -> Onder: pool_14 (Wiki:12, Smogon:11) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Artista -> Rovilio: pool_14 (Wiki:12, Smogon:11) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Artista -> Roco: pool_14 (Wiki:12, Smogon:11) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Artista -> Rubello: pool_14 (Wiki:12, Smogon:11) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Avventuriero -> Rudy: pool_2 (Wiki:13, Smogon:13)
+[EXACT] Avventuriero -> Ray: pool_2 (Wiki:13, Smogon:13)
+[EXACT] Avventuriero -> Glen: pool_9 (Wiki:35, Smogon:35)
+[EXACT] Avventuriero -> Delisio: pool_9 (Wiki:35, Smogon:35)
+[EXACT] Avventuriero -> Romeo: pool_34 (Wiki:23, Smogon:23)
+[EXACT] Avventuriero -> Genesio: pool_35 (Wiki:14, Smogon:14)
+[EXACT] Bimbo e Bimba -> Lollo: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Bimbo e Bimba -> Ciccino: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Bimbo e Bimba -> Gino: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Bimbo e Bimba -> Attilio: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Bimbo e Bimba -> Silvana: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Bimbo e Bimba -> Potita: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Bimbo e Bimba -> Fiorina ed Eurosia: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Bimbo e Bimba -> Francia: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Bimbo e Bimba -> Italia: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Bimbo e Bimba -> Carino: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Bimbo e Bimba -> Ireneo: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Buffone -> Franco: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Buffone -> Sabino: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Buffone -> Armando: pool_5 (Wiki:38, Smogon:38)
+[SUPERSET] Buffone -> Onofrio: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Buffone -> Rildo: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Buffone -> Giobbe: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Buffone -> Lindo: pool_42 (Wiki:23, Smogon:23)
+[EXACT] Buffone -> Vanio: pool_42 (Wiki:23, Smogon:23)
+[EXACT] Bullo -> Joshua: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Bullo -> Tella: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Bullo -> Mimì: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Bullo -> Egerio: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Bullo -> Cleto: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Bullo -> Fabio: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Cameriera -> Isotta: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Cameriera -> Giusi: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Cameriera -> Leta: pool_1 (Wiki:66, Smogon:66)
+[SUPERSET] Cameriera -> Vanna: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Cameriera -> Rosa: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Cameriera -> Lucina: pool_7 (Wiki:88, Smogon:88)
+[SUPERSET] Cameriera -> Divina: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Cameriere -> Stefano: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Cameriere -> Abdul: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Cameriere -> Goro: pool_1 (Wiki:66, Smogon:66)
+[SUPERSET] Cameriere -> Iader: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Cameriere -> Attalo: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Cameriere -> Benetto: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Cameriere -> Florian: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Centauro -> Nemo: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Centauro -> Dino: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Centauro -> Rezio: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Centauro -> Eneo: pool_13 (Wiki:23, Smogon:23)
+[EXACT] Centauro -> Geronio: pool_13 (Wiki:23, Smogon:23)
+[EXACT] Centauro -> Onorino: pool_13 (Wiki:23, Smogon:23)
+[EXACT] Centauro -> Ruffino: pool_40 (Wiki:18, Smogon:18)
+[EXACT] Centauro -> Carolo: pool_40 (Wiki:18, Smogon:18)
+[EXACT] Ciclista -> Clelio: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Ciclista -> Mico: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Ciclista -> Antonia: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Ciclista -> Cina: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Ciclista -> Fredo: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Ciclista -> Mirteo: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Ciclista -> Inga: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Ciclista -> Merope: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Ciclista -> Pericle: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Ciclista -> Onorio: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Ciclista -> Manuela: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Ciclista -> Olelia: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Cinturanera -> Pietro: pool_29 (Wiki:45, Smogon:45)
+[EXACT] Cinturanera -> Rigo: pool_29 (Wiki:45, Smogon:45)
+[EXACT] Cinturanera -> Fede: pool_29 (Wiki:45, Smogon:45)
+[EXACT] Combat Girl -> Enza: pool_29 (Wiki:45, Smogon:45)
+[EXACT] Combat Girl -> Evina: pool_29 (Wiki:45, Smogon:45)
+[EXACT] Combat Girl -> Ores: pool_29 (Wiki:45, Smogon:45)
+[EXACT] Domestica -> Toni: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Domestica -> Tella: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Domestica -> Tina: pool_5 (Wiki:38, Smogon:38)
+[SUPERSET] Domestica -> Uriana: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Domestica -> Pierina: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Domestica -> Marisa: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Domestica -> Donata: pool_15 (Wiki:15, Smogon:15)
+[EXACT] Domestica -> Olfina: pool_15 (Wiki:15, Smogon:15)
+[EXACT] Elegantone -> Birillo: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Elegantone -> Mino: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Elegantone -> Maio: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Elegantone -> Ponio: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Elegantone -> Lauro: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Elegantone -> Amelio: pool_7 (Wiki:88, Smogon:88)
+[SUPERSET] Fantallenatore e Fantallenatrice -> Leandra: pool_30 (Wiki:70, Smogon:69) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Fantallenatore e Fantallenatrice -> Asperto: pool_30 (Wiki:70, Smogon:69) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Fantallenatore e Fantallenatrice -> Antalea: pool_31 (Wiki:45, Smogon:45)
+[EXACT] Fantallenatore e Fantallenatrice -> Gracco: pool_31 (Wiki:45, Smogon:45)
+[EXACT] Fantallenatore e Fantallenatrice -> Ires: pool_32 (Wiki:18, Smogon:18)
+[EXACT] Fantallenatore e Fantallenatrice -> Calisto: pool_32 (Wiki:18, Smogon:18)
+[EXACT] Ferroviario -> Oredano: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Ferroviario -> Lele: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Ferroviario -> Manolo: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Ferroviario -> Emirio: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Ferroviario -> Arrigo: pool_51 (Wiki:10, Smogon:10)
+[EXACT] Ferroviario -> Iago: pool_51 (Wiki:10, Smogon:10)
+[EXACT] Gentiluomo -> Numa: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Gentiluomo -> Fiorino: pool_5 (Wiki:38, Smogon:38)
+[SUPERSET] Gentiluomo -> Zino: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Gentiluomo -> Demaro: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Gentiluomo -> Stani: pool_33 (Wiki:20, Smogon:20)
+[EXACT] Gentiluomo -> Lucino: pool_33 (Wiki:20, Smogon:20)
+[EXACT] Giramondo -> Flavio: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Giramondo -> Rafa: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Giramondo -> Oreste: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Giramondo -> Fridia: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Giramondo -> Fellina: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Giramondo -> Luce: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Giramondo -> Cassio: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Giramondo -> Gervaso: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Giramondo -> Ivalda: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Giramondo -> Zlata: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Giramondo -> Olide: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Giramondo -> Massima: pool_7 (Wiki:88, Smogon:88)
+[SUPERSET] Giramondo -> Onevio: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Giramondo -> Editta: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Guardia -> Salvio: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Guardia -> Tino: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Guardia -> Dardo: pool_21 (Wiki:19, Smogon:19)
+[EXACT] Guardia -> Savio: pool_21 (Wiki:19, Smogon:19)
+[EXACT] Guardia -> Nunzio: pool_49 (Wiki:41, Smogon:41)
+[EXACT] Guardia -> Alessio: pool_49 (Wiki:41, Smogon:41)
+[EXACT] Infermiera -> Leonida: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Infermiera -> Anna: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Infermiera -> Marika: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Infermiera -> Zelinda: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Infermiera -> Olivia: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Infermiera -> Moranda: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Infermiera -> Nilde: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Lady -> Zeffira: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Lady -> Iolanda: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Lady -> Elma: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Lady -> Fedra: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Lady -> Vilma: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Lady -> Ernesta: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Lavoratore -> Alpo: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Lavoratore -> Orise: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Lavoratore -> Finuzzo: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Lavoratore -> Melino: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Lavoratore -> Remo: pool_18 (Wiki:12, Smogon:12)
+[EXACT] Lavoratore -> Stenio: pool_18 (Wiki:12, Smogon:12)
+[EXACT] Lavoratore -> Bertino: pool_9 (Wiki:35, Smogon:35)
+[EXACT] Lavoratore -> Bigio: pool_9 (Wiki:35, Smogon:35)
+[EXACT] Lavoratore -> Tonello: pool_46 (Wiki:10, Smogon:10)
+[EXACT] Lavoratore -> Magdalo: pool_46 (Wiki:10, Smogon:10)
+[EXACT] Lavoratore -> Plavo: pool_47 (Wiki:17, Smogon:17)
+[EXACT] Lavoratore -> Donelio: pool_48 (Wiki:12, Smogon:12)
+[EXACT] Madame -> Zenaide: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Madame -> Natalia: pool_5 (Wiki:38, Smogon:38)
+[SUPERSET] Madame -> Nera: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Madame -> Neride: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Madame -> Parda: pool_33 (Wiki:20, Smogon:20)
+[EXACT] Madame -> Renata: pool_33 (Wiki:20, Smogon:20)
+[EXACT] Maestrina -> Fanny: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Maestrina -> Felisa: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Maestrina -> Dania: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Maestrina -> Lella: pool_15 (Wiki:15, Smogon:15)
+[EXACT] Maestrina -> Tatiana: pool_16 (Wiki:7, Smogon:7)
+[EXACT] Maestrina -> Ciretta: pool_17 (Wiki:9, Smogon:9)
+[EXACT] Maestrina -> Wilma: pool_16 (Wiki:7, Smogon:7)
+[EXACT] Maestrina -> Dona: pool_16 (Wiki:7, Smogon:7)
+[EXACT] Medico -> Fusco: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Medico -> Morano: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Medico -> Aldrigo: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Medico -> Lotario: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Medico -> Plicio: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Medico -> Armenio: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Medico -> Fantino: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Netturbino -> Valdo: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Netturbino -> Otello: pool_5 (Wiki:38, Smogon:38)
+[EXACT] Netturbino -> Zanio: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Netturbino -> Almio: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Netturbino -> Adriano: pool_50 (Wiki:48, Smogon:48)
+[EXACT] Netturbino -> Termino: pool_50 (Wiki:48, Smogon:48)
+[EXACT] Ombrellina -> Licia: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Ombrellina -> Loretta: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Ombrellina -> Nannina: pool_1 (Wiki:66, Smogon:66)
+[SUPERSET] Ombrellina -> Leonia: pool_11 (Wiki:47, Smogon:46) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Ombrellina -> Milca: pool_11 (Wiki:47, Smogon:46) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Ombrellina -> Rosetta: pool_11 (Wiki:47, Smogon:46) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Ombrellina -> Severa: pool_38 (Wiki:24, Smogon:24)
+[EXACT] Ombrellina -> Umberta: pool_38 (Wiki:24, Smogon:24)
+[EXACT] Panettiera -> Evendra: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Panettiera -> Flaide: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Panettiera -> Ilarina: pool_1 (Wiki:66, Smogon:66)
+[SUPERSET] Panettiera -> Corinda: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Panettiera -> Egla: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Panettiera -> Mena: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Panettiera -> Cenzina: pool_41 (Wiki:13, Smogon:13)
+[EXACT] Panettiera -> Mea: pool_41 (Wiki:13, Smogon:13)
+[EXACT] Pescatore -> Carlo: pool_3 (Wiki:9, Smogon:9)
+[EXACT] Pescatore -> Filis: pool_3 (Wiki:9, Smogon:9)
+[EXACT] Pescatore -> Baldo: pool_10 (Wiki:28, Smogon:28)
+[EXACT] Pescatore -> Almiero: pool_10 (Wiki:28, Smogon:28)
+[EXACT] Pescatore -> Nino: pool_10 (Wiki:28, Smogon:28)
+[EXACT] Pescatore -> Romildo: pool_10 (Wiki:28, Smogon:28)
+[EXACT] Pilota -> Pinto: pool_25 (Wiki:12, Smogon:12)
+[EXACT] Pilota -> Rocco: pool_25 (Wiki:12, Smogon:12)
+[EXACT] Pilota -> Mingo: pool_52 (Wiki:24, Smogon:24)
+[EXACT] Pilota -> Bardo: pool_52 (Wiki:24, Smogon:24)
+[EXACT] PokéFan -> Rio: pool_1 (Wiki:66, Smogon:66)
+[EXACT] PokéFan -> Gigetto: pool_1 (Wiki:66, Smogon:66)
+[EXACT] PokéFan -> Manuele: pool_1 (Wiki:66, Smogon:66)
+[EXACT] PokéFan -> Elisa: pool_1 (Wiki:66, Smogon:66)
+[EXACT] PokéFan -> Timotea: pool_1 (Wiki:66, Smogon:66)
+[EXACT] PokéFan -> Lisetta: pool_1 (Wiki:66, Smogon:66)
+[SUPERSET] PokéFan -> Ideo: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] PokéFan -> Onesio: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] PokéFan -> Luigina: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] PokéFan -> Oris: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Pokémon Ranger -> Mondino: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Pokémon Ranger -> Andrea: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Pokémon Ranger -> Veridia: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Pokémon Ranger -> Arge: pool_7 (Wiki:88, Smogon:88)
+[SUPERSET] Pokémon Ranger -> Maudo: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Pokémon Ranger -> Cesarea: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Psiche -> Nappo: pool_28 (Wiki:26, Smogon:26)
+[EXACT] Psiche -> Delmino: pool_28 (Wiki:26, Smogon:26)
+[EXACT] Psiche -> Antonio: pool_28 (Wiki:26, Smogon:26)
+[EXACT] Psiche -> Ervina: pool_28 (Wiki:26, Smogon:26)
+[EXACT] Psiche -> Mia: pool_28 (Wiki:26, Smogon:26)
+[EXACT] Psiche -> Ramona: pool_28 (Wiki:26, Smogon:26)
+[EXACT] Pupa -> Giorgia: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Pupa -> Tonia: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Pupa -> Consy: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Pupa -> Miriam: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Pupa -> Maria: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Pupa -> Alfonsa: pool_7 (Wiki:88, Smogon:88)
+[SUPERSET] Scienziato e Scienziata -> Alidora: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Scienziato e Scienziata -> Ellia: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Scienziato e Scienziata -> Lucinio: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Scienziato e Scienziata -> Severo: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Scienziato e Scienziata -> Tazia: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Scienziato e Scienziata -> Ando: pool_7 (Wiki:88, Smogon:88)
+[SUPERSET] Scolaro e Scolara -> Diego: pool_7 (Wiki:154, Smogon:88) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Scolaro e Scolara -> Brando: pool_7 (Wiki:154, Smogon:88) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Scolaro e Scolara -> Gigi: pool_7 (Wiki:154, Smogon:88) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Scolaro e Scolara -> Calvino: pool_7 (Wiki:154, Smogon:88) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Scolaro e Scolara -> Mina: pool_7 (Wiki:154, Smogon:88) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Scolaro e Scolara -> Rina: pool_7 (Wiki:154, Smogon:88) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Scolaro e Scolara -> Momò: pool_7 (Wiki:154, Smogon:88) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Scolaro e Scolara -> Raniera: pool_7 (Wiki:154, Smogon:88) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Scolaro e Scolara -> Anzio: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Scolaro e Scolara -> Ciro: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Scolaro e Scolara -> Olisia: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Scolaro e Scolara -> Alberta: pool_7 (Wiki:88, Smogon:88)
+[EXACT] Veterano e Veterana -> Gallo: pool_33 (Wiki:20, Smogon:20)
+[EXACT] Veterano e Veterana -> Lorello: pool_33 (Wiki:20, Smogon:20)
+[EXACT] Veterano e Veterana -> Imma: pool_33 (Wiki:20, Smogon:20)
+[EXACT] Veterano e Veterana -> Tonita: pool_33 (Wiki:20, Smogon:20)
+[SUPERSET] Veterano e Veterana -> Orenzio: pool_30 (Wiki:70, Smogon:69) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Veterano e Veterana -> Ughetto: pool_30 (Wiki:70, Smogon:69) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Veterano e Veterana -> Doretta: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[SUPERSET] Veterano e Veterana -> Gorina: pool_8 (Wiki:87, Smogon:86) -> La Wiki include interamente la Pool Smogon.
+[EXACT] Zuccapelata -> Rivo: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Zuccapelata -> Sergio: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Zuccapelata -> Niccolò: pool_1 (Wiki:66, Smogon:66)
+[EXACT] Zuccapelata -> Maurino: pool_12 (Wiki:31, Smogon:31)
+[EXACT] Zuccapelata -> Fermo: pool_12 (Wiki:31, Smogon:31)
+[EXACT] Zuccapelata -> Reo: pool_12 (Wiki:31, Smogon:31)
+[EXACT] Zuccapelata -> Marrigo: pool_39 (Wiki:12, Smogon:12)
+[EXACT] Zuccapelata -> Jago: pool_39 (Wiki:12, Smogon:12)

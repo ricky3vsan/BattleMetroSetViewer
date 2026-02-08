@@ -1,0 +1,608 @@
+[
+  {
+    "id": 149,
+    "name": "Cheri Berry",
+    "type": "Berries",
+    "description": "If held by a Pokémon, it recovers from paralysis."
+  },
+  {
+    "id": 150,
+    "name": "Chesto Berry",
+    "type": "Berries",
+    "description": "If held by a Pokémon, it recovers from sleep."
+  },
+  {
+    "id": 151,
+    "name": "Pecha Berry",
+    "type": "Berries",
+    "description": "If held by a Pokémon, it recovers from poison."
+  },
+  {
+    "id": 152,
+    "name": "Rawst Berry",
+    "type": "Berries",
+    "description": "If held by a Pokémon, it recovers from a burn."
+  },
+  {
+    "id": 156,
+    "name": "Persim Berry",
+    "type": "Berries",
+    "description": "If held by a Pokémon, it recovers from confusion."
+  },
+  {
+    "id": 157,
+    "name": "Lum Berry",
+    "type": "Berries",
+    "description": "If held by a Pokémon, it recovers from any status problem."
+  },
+  {
+    "id": 158,
+    "name": "Sitrus Berry",
+    "type": "Berries",
+    "description": "If held by a Pokémon, it heals the user's HP a little."
+  },
+  {
+    "id": 184,
+    "name": "Occa Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Fire-type attack against the holding Pokémon."
+  },
+  {
+    "id": 185,
+    "name": "Passho Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Water-type attack against the holding Pokémon."
+  },
+  {
+    "id": 186,
+    "name": "Wacan Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Electric-type attack against the holding Pokémon."
+  },
+  {
+    "id": 187,
+    "name": "Rindo Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Grass-type attack against the holding Pokémon."
+  },
+  {
+    "id": 188,
+    "name": "Yache Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Ice-type attack against the holding Pokémon."
+  },
+  {
+    "id": 189,
+    "name": "Chople Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Fighting-type attack against the holding Pokémon."
+  },
+  {
+    "id": 191,
+    "name": "Shuca Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Ground-type attack against the holding Pokémon."
+  },
+  {
+    "id": 192,
+    "name": "Coba Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Flying-type attack against the holding Pokémon."
+  },
+  {
+    "id": 193,
+    "name": "Payapa Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Psychic-type attack against the holding Pokémon."
+  },
+  {
+    "id": 194,
+    "name": "Tanga Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Bug-type attack against the holding Pokémon."
+  },
+  {
+    "id": 195,
+    "name": "Charti Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Rock-type attack against the holding Pokémon."
+  },
+  {
+    "id": 196,
+    "name": "Kasib Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Ghost-type attack against the holding Pokémon."
+  },
+  {
+    "id": 197,
+    "name": "Haban Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Dragon-type attack against the holding Pokémon."
+  },
+  {
+    "id": 198,
+    "name": "Colbur Berry",
+    "type": "Berries",
+    "description": "Weakens a supereffective Dark-type attack against the holding Pokémon."
+  },
+  {
+    "id": 201,
+    "name": "Liechi Berry",
+    "type": "Berries",
+    "description": "Raises Attack when HP is low."
+  },
+  {
+    "id": 202,
+    "name": "Ganlon Berry",
+    "type": "Berries",
+    "description": "Raises Defense when HP is low."
+  },
+  {
+    "id": 203,
+    "name": "Salac Berry",
+    "type": "Berries",
+    "description": "Raises Speed when HP is low."
+  },
+  {
+    "id": 204,
+    "name": "Petaya Berry",
+    "type": "Berries",
+    "description": "Raises Special Attack when HP is low."
+  },
+  {
+    "id": 208,
+    "name": "Enigma Berry",
+    "type": "Berries",
+    "description": "If held by a Pokémon, it restores its HP if it is hit by any supereffective attack."
+  },
+  {
+    "id": 210,
+    "name": "Custap Berry",
+    "type": "Berries",
+    "description": "Holder can move first when HP is low."
+  },
+  {
+    "id": 211,
+    "name": "Jaboca Berry",
+    "type": "Berries",
+    "description": "If held by a Pokémon and a physical attack lands, the attacker also takes damage."
+  },
+  {
+    "id": 214,
+    "name": "White Herb",
+    "type": "Hold items",
+    "description": "An item to be held by a POKéMON. It restores any lowered stat in battle. It can be used only once."
+  },
+  {
+    "id": 217,
+    "name": "Quick Claw",
+    "type": "Hold items",
+    "description": "An item to be held by a Pokémon. A light, sharp claw that lets the bearer move first occasionally."
+  },
+  {
+    "id": 220,
+    "name": "Choice Band",
+    "type": "Hold items",
+    "description": "Raises Attack, but only one move can be used."
+  },
+  {
+    "id": 221,
+    "name": "King's Rock",
+    "type": "Hold items",
+    "description": "May cause opponent to flinch. Evolves Poliwhirl and Slowpoke when traded holding the item."
+  },
+  {
+    "id": 230,
+    "name": "Focus Band",
+    "type": "Hold items",
+    "description": "An item to be held by a Pokémon. The holder may endure a potential KO attack, leaving it with just 1 HP."
+  },
+  {
+    "id": 232,
+    "name": "Scope Lens",
+    "type": "Hold items",
+    "description": "Increases critical-hit ratio."
+  },
+  {
+    "id": 233,
+    "name": "Metal Coat",
+    "type": "Hold items",
+    "description": "Increases the power of Steel-type moves. Evolves Onix and Scyther when traded holding the item."
+  },
+  {
+    "id": 234,
+    "name": "Leftovers",
+    "type": "Hold items",
+    "description": "An item to be held by a Pokémon. The holder's HP is gradually restored during battle."
+  },
+  {
+    "id": 237,
+    "name": "Soft Sand",
+    "type": "Hold items",
+    "description": "Increases the power of Ground-type moves."
+  },
+  {
+    "id": 238,
+    "name": "Hard Stone",
+    "type": "Hold items",
+    "description": "Increases the power of Rock-type moves."
+  },
+  {
+    "id": 239,
+    "name": "Miracle Seed",
+    "type": "Hold items",
+    "description": "Increases the power of Grass-type moves."
+  },
+  {
+    "id": 241,
+    "name": "Black Belt",
+    "type": "Hold items",
+    "description": "Increases the power of Fighting-type moves."
+  },
+  {
+    "id": 242,
+    "name": "Magnet",
+    "type": "Hold items",
+    "description": "Increases the power of Electric-type moves."
+  },
+  {
+    "id": 243,
+    "name": "Mystic Water",
+    "type": "Hold items",
+    "description": "Increases the power of Water-type moves."
+  },
+  {
+    "id": 244,
+    "name": "Sharp Beak",
+    "type": "Hold items",
+    "description": "Increases the power of Flying-type moves."
+  },
+  {
+    "id": 245,
+    "name": "Poison Barb",
+    "type": "Hold items",
+    "description": "Increases the power of Poison-type moves."
+  },
+  {
+    "id": 247,
+    "name": "Spell Tag",
+    "type": "Hold items",
+    "description": "Increases the power of Ghost-type moves."
+  },
+  {
+    "id": 249,
+    "name": "Charcoal",
+    "type": "Hold items",
+    "description": "Increases the power of Fire-type moves."
+  },
+  {
+    "id": 250,
+    "name": "Dragon Fang",
+    "type": "Hold items",
+    "description": "Increases the power of Dragon-type moves."
+  },
+  {
+    "id": 251,
+    "name": "Silk Scarf",
+    "type": "Hold items",
+    "description": "Increases the power of Normal-type moves."
+  },
+  {
+    "id": 253,
+    "name": "Shell Bell",
+    "type": "Hold items",
+    "description": "An item to be held by a Pokémon. The holder's HP is restored a little every time it inflicts damage."
+  },
+  {
+    "id": 255,
+    "name": "Lax Incense",
+    "type": "Hold items",
+    "description": "Lowers the opponent's accuracy. Breeding Wobbuffet produces Wynaut when held."
+  },
+  {
+    "id": 258,
+    "name": "Thick Club",
+    "type": "Hold items",
+    "description": "Increases Attack when held by Cubone or Marowak."
+  },
+  {
+    "id": 265,
+    "name": "Wide Lens",
+    "type": "Hold items",
+    "description": "Increases the accuracy of moves."
+  },
+  {
+    "id": 266,
+    "name": "Muscle Band",
+    "type": "Hold items",
+    "description": "Increases the power of Physical-category moves."
+  },
+  {
+    "id": 267,
+    "name": "Wise Glasses",
+    "type": "Hold items",
+    "description": "Increases the power of Special-category moves."
+  },
+  {
+    "id": 268,
+    "name": "Expert Belt",
+    "type": "Hold items",
+    "description": "Increases the power of super-effective moves."
+  },
+  {
+    "id": 269,
+    "name": "Light Clay",
+    "type": "Hold items",
+    "description": "A Pokémon held item that extends the duration of barrier moves like Light Screen and Reflect used by the holder."
+  },
+  {
+    "id": 270,
+    "name": "Life Orb",
+    "type": "Hold items",
+    "description": "Increases the power of moves, but loses HP each turn."
+  },
+  {
+    "id": 271,
+    "name": "Power Herb",
+    "type": "Hold items",
+    "description": "A single-use item to be held by a Pokémon. It allows the immediate use of a move that charges on the first turn."
+  },
+  {
+    "id": 272,
+    "name": "Toxic Orb",
+    "type": "Hold items",
+    "description": "An item to be held by a Pokémon. It is a bizarre orb that badly poisons the holder in battle."
+  },
+  {
+    "id": 273,
+    "name": "Flame Orb",
+    "type": "Hold items",
+    "description": "An item to be held by a Pokémon. It is a bizarre orb that inflicts a burn on the holder in battle."
+  },
+  {
+    "id": 275,
+    "name": "Focus Sash",
+    "type": "Hold items",
+    "description": "An item to be held by a Pokémon. If it has full HP, the holder will endure one potential KO attack, leaving 1 HP."
+  },
+  {
+    "id": 276,
+    "name": "Zoom Lens",
+    "type": "Hold items",
+    "description": "Raises a move's accuracy if the holder moves after its target."
+  },
+  {
+    "id": 277,
+    "name": "Metronome",
+    "type": "Hold items",
+    "description": "Increases the power of moves used consecutively."
+  },
+  {
+    "id": 278,
+    "name": "Iron Ball",
+    "type": "Hold items",
+    "description": "A Pokémon held item that cuts Speed. It makes Flying-type and levitating holders susceptible to Ground moves."
+  },
+  {
+    "id": 280,
+    "name": "Destiny Knot",
+    "type": "Hold items",
+    "description": "A long, thin, bright-red string to be held by a Pokémon. If the holder becomes infatuated, the foe does too."
+  },
+  {
+    "id": 281,
+    "name": "Black Sludge",
+    "type": "Hold items",
+    "description": "A held item that gradually restores the HP of Poison-type Pokémon. It inflicts damage on all other types."
+  },
+  {
+    "id": 282,
+    "name": "Icy Rock",
+    "type": "Hold items",
+    "description": "A Pokémon held item that extends the duration of the move Hail used by the holder."
+  },
+  {
+    "id": 283,
+    "name": "Smooth Rock",
+    "type": "Hold items",
+    "description": "A Pokémon held item that extends the duration of the move Sandstorm used by the holder."
+  },
+  {
+    "id": 284,
+    "name": "Heat Rock",
+    "type": "Hold items",
+    "description": "A Pokémon held item that extends the duration of the move Sunny Day used by the holder."
+  },
+  {
+    "id": 285,
+    "name": "Damp Rock",
+    "type": "Hold items",
+    "description": "A Pokémon held item that extends the duration of the move Rain Dance used by the holder."
+  },
+  {
+    "id": 286,
+    "name": "Grip Claw",
+    "type": "Hold items",
+    "description": "A Pokémon held item that extends the duration of multiturn attacks like Bind and Wrap."
+  },
+  {
+    "id": 287,
+    "name": "Choice Scarf",
+    "type": "Hold items",
+    "description": "Raises Speed, but only one move can be used."
+  },
+  {
+    "id": 296,
+    "name": "Big Root",
+    "type": "Hold items",
+    "description": "Recovers more HP from HP-stealing moves."
+  },
+  {
+    "id": 297,
+    "name": "Choice Specs",
+    "type": "Hold items",
+    "description": "Raises Special Attack, but only one move can be used."
+  },
+  {
+    "id": 299,
+    "name": "Splash Plate",
+    "type": "Hold items",
+    "description": "Increases power of Water-type moves. Changes Arceus' type to Water."
+  },
+  {
+    "id": 304,
+    "name": "Toxic Plate",
+    "type": "Hold items",
+    "description": "Increases power of Poison-type moves. Changes Arceus' type to Poison."
+  },
+  {
+    "id": 308,
+    "name": "Insect Plate",
+    "type": "Hold items",
+    "description": "Increases power of Bug-type moves. Changes Arceus' type to Bug."
+  },
+  {
+    "id": 316,
+    "name": "Full Incense",
+    "type": "Hold items",
+    "description": "Holder always attacks last. Breeding Snorlax produces Munchlax when held."
+  },
+  {
+    "id": 318,
+    "name": "Rose Incense",
+    "type": "Hold items",
+    "description": "Increases the power of Grass-type moves. Breeding Roselia or Roserade produces Budew when held."
+  },
+  {
+    "id": 326,
+    "name": "Razor Claw",
+    "type": "Hold items",
+    "description": "Increases critical-hit ratio. Evolves Sneasel when held at night."
+  },
+  {
+    "id": 327,
+    "name": "Razor Fang",
+    "type": "Hold items",
+    "description": "May cause opponent to flinch. Evolves Gligar when held at night."
+  },
+  {
+    "id": 540,
+    "name": "Rocky Helmet",
+    "type": "Hold items",
+    "description": "If the holder of this item takes damage, the attacker will also be damaged upon contact."
+  },
+  {
+    "id": 541,
+    "name": "Air Balloon",
+    "type": "Hold items",
+    "description": "When held by a Pokémon, the Pokémon will float into the air. When the holder is attacked, this item will burst."
+  },
+  {
+    "id": 543,
+    "name": "Ring Target",
+    "type": "Hold items",
+    "description": "Moves that would otherwise have no effect will land on the Pokémon that holds it."
+  },
+  {
+    "id": 544,
+    "name": "Binding Band",
+    "type": "Hold items",
+    "description": "A band that increases the power of binding moves when held."
+  },
+  {
+    "id": 545,
+    "name": "Absorb Bulb",
+    "type": "Hold items",
+    "description": "A consumable bulb. If the holder is hit by a Water-type move, its Sp. Atk will rise."
+  },
+  {
+    "id": 546,
+    "name": "Cell Battery",
+    "type": "Hold items",
+    "description": "A consumable battery. If the holder is hit by an Electric-type move, its Attack will rise."
+  },
+  {
+    "id": 548,
+    "name": "Fire Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Fire-type move only once."
+  },
+  {
+    "id": 549,
+    "name": "Water Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Water-type move only once."
+  },
+  {
+    "id": 550,
+    "name": "Electric Gem",
+    "type": "Hold items",
+    "description": "Increases the power of an Electric-type move only once."
+  },
+  {
+    "id": 551,
+    "name": "Grass Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Grass-type move only once."
+  },
+  {
+    "id": 552,
+    "name": "Ice Gem",
+    "type": "Hold items",
+    "description": "Increases the power of an Ice-type move only once."
+  },
+  {
+    "id": 554,
+    "name": "Poison Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Poison-type move only once."
+  },
+  {
+    "id": 555,
+    "name": "Ground Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Ground-type move only once."
+  },
+  {
+    "id": 556,
+    "name": "Flying Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Flying-type move only once."
+  },
+  {
+    "id": 557,
+    "name": "Psychic Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Psychic-type move only once."
+  },
+  {
+    "id": 559,
+    "name": "Rock Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Rock-type move only once."
+  },
+  {
+    "id": 561,
+    "name": "Dragon Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Dragon-type move only once."
+  },
+  {
+    "id": 562,
+    "name": "Dark Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Dark-type move only once."
+  },
+  {
+    "id": 563,
+    "name": "Steel Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Steel-type move only once."
+  },
+  {
+    "id": 564,
+    "name": "Normal Gem",
+    "type": "Hold items",
+    "description": "Increases the power of a Normal-type move only once."
+  }
+]
