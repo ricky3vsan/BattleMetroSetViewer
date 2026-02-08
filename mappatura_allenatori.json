@@ -1,0 +1,1580 @@
+{
+  "Ace Trainer": [
+    {
+      "en": "Gwen",
+      "it": "Leandra",
+      "pool": "pool_30"
+    },
+    {
+      "en": "Farley",
+      "it": "Asperto",
+      "pool": "pool_30"
+    },
+    {
+      "en": "Mooi",
+      "it": "Antalea",
+      "pool": "pool_31"
+    },
+    {
+      "en": "Dylan",
+      "it": "Gracco",
+      "pool": "pool_31"
+    },
+    {
+      "en": "Palm",
+      "it": "Ires",
+      "pool": "pool_32"
+    },
+    {
+      "en": "Reigel",
+      "it": "Calisto",
+      "pool": "pool_32"
+    }
+  ],
+  "Artist": [
+    {
+      "en": "Chestin",
+      "it": "Aristo",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Persim",
+      "it": "Olerio",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Peachum",
+      "it": "Uberto",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Bogey",
+      "it": "Lorenzo",
+      "pool": "pool_14"
+    },
+    {
+      "en": "Dali",
+      "it": "Onder",
+      "pool": "pool_14"
+    },
+    {
+      "en": "Iron",
+      "it": "Rovilio",
+      "pool": "pool_14"
+    },
+    {
+      "en": "Hacikan",
+      "it": "Roco",
+      "pool": "pool_44"
+    },
+    {
+      "en": "Rikkyu",
+      "it": "Rubello",
+      "pool": "pool_44"
+    }
+  ],
+  "Backpacker": [
+    {
+      "en": "Irwin",
+      "it": "Flavio",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Ananda",
+      "it": "Rafa",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Serjbu",
+      "it": "Oreste",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Myera",
+      "it": "Fridia",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Tatyana",
+      "it": "Fellina",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Theresa",
+      "it": "Luce",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Mabon",
+      "it": "Cassio",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Shamus",
+      "it": "Gervaso",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Polina",
+      "it": "Ivalda",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Zlata",
+      "it": "Zlata",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Cedric",
+      "it": "Olide",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Simone",
+      "it": "Massima",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Felton",
+      "it": "Onevio",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Wald",
+      "it": "Editta",
+      "pool": "pool_8"
+    }
+  ],
+  "Baker": [
+    {
+      "en": "Carabel",
+      "it": "Evendra",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Klara",
+      "it": "Flaide",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Olga",
+      "it": "Ilarina",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Chelsie",
+      "it": "Corinda",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Col",
+      "it": "Egla",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Maris",
+      "it": "Mena",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Judy",
+      "it": "Cenzina",
+      "pool": "pool_41"
+    },
+    {
+      "en": "Vespera",
+      "it": "Mea",
+      "pool": "pool_41"
+    }
+  ],
+  "Battle Girl": [
+    {
+      "en": "Aces",
+      "it": "Enza",
+      "pool": "pool_29"
+    },
+    {
+      "en": "Flush",
+      "it": "Evina",
+      "pool": "pool_29"
+    },
+    {
+      "en": "Queenie",
+      "it": "Ores",
+      "pool": "pool_29"
+    }
+  ],
+  "Biker": [
+    {
+      "en": "Nichols",
+      "it": "Nemo",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Paulo",
+      "it": "Dino",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Balut",
+      "it": "Rezio",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Jacob",
+      "it": "Eneo",
+      "pool": "pool_13"
+    },
+    {
+      "en": "Joachim",
+      "it": "Geronio",
+      "pool": "pool_13"
+    },
+    {
+      "en": "Xavier",
+      "it": "Onorino",
+      "pool": "pool_13"
+    },
+    {
+      "en": "Petro",
+      "it": "Ruffino",
+      "pool": "pool_40"
+    },
+    {
+      "en": "Philipo",
+      "it": "Carolo",
+      "pool": "pool_40"
+    }
+  ],
+  "Black Belt": [
+    {
+      "en": "Enpi",
+      "it": "Pietro",
+      "pool": "pool_29"
+    },
+    {
+      "en": "Harimao",
+      "it": "Rigo",
+      "pool": "pool_29"
+    },
+    {
+      "en": "Unsu",
+      "it": "Fede",
+      "pool": "pool_29"
+    }
+  ],
+  "Clerk": [
+    {
+      "en": "Micah",
+      "it": "Comodo",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Henrik",
+      "it": "Uranio",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Basiléu",
+      "it": "Rodrigo",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Hoffman",
+      "it": "Alonso",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Lara",
+      "it": "Naide",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Elodie",
+      "it": "Fledia",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Vadim",
+      "it": "Eddi",
+      "pool": "pool_22"
+    },
+    {
+      "en": "Yuri",
+      "it": "Yuri",
+      "pool": "pool_22"
+    },
+    {
+      "en": "Mohair",
+      "it": "Ortilia",
+      "pool": "pool_22"
+    },
+    {
+      "en": "Velour",
+      "it": "Milena",
+      "pool": "pool_22"
+    },
+    {
+      "en": "Faust",
+      "it": "Lotis",
+      "pool": "pool_26"
+    },
+    {
+      "en": "Ulfgang",
+      "it": "Vanno",
+      "pool": "pool_26"
+    },
+    {
+      "en": "Bank",
+      "it": "Barzio",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Elwin",
+      "it": "Raulino",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Anette",
+      "it": "America",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Anora",
+      "it": "Basilia",
+      "pool": "pool_24"
+    }
+  ],
+  "Cyclist": [
+    {
+      "en": "Emil",
+      "it": "Clelio",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Kegan",
+      "it": "Mico",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Way",
+      "it": "Antonia",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Min",
+      "it": "Cina",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Amhed",
+      "it": "Fredo",
+      "pool": "pool_20"
+    },
+    {
+      "en": "Hamid",
+      "it": "Mirteo",
+      "pool": "pool_20"
+    },
+    {
+      "en": "Minnow",
+      "it": "Inga",
+      "pool": "pool_20"
+    },
+    {
+      "en": "Oren",
+      "it": "Merope",
+      "pool": "pool_20"
+    },
+    {
+      "en": "Dante",
+      "it": "Pericle",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Marion",
+      "it": "Onorio",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Birgit",
+      "it": "Manuela",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Margit",
+      "it": "Olelia",
+      "pool": "pool_23"
+    }
+  ],
+  "Depot Agent": [
+    {
+      "en": "Furze",
+      "it": "Oredano",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Cloud",
+      "it": "Lele",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Cameron",
+      "it": "Manolo",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Jackie",
+      "it": "Emirio",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Isadore",
+      "it": "Arrigo",
+      "pool": "pool_51"
+    },
+    {
+      "en": "Ramses",
+      "it": "Iago",
+      "pool": "pool_51"
+    }
+  ],
+  "Doctor": [
+    {
+      "en": "Godwin",
+      "it": "Fusco",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Kocher",
+      "it": "Morano",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Adenine",
+      "it": "Aldrigo",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Frank",
+      "it": "Lotario",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Thymine",
+      "it": "Plicio",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Dwight",
+      "it": "Armenio",
+      "pool": "pool_26"
+    },
+    {
+      "en": "Levant",
+      "it": "Fantino",
+      "pool": "pool_26"
+    }
+  ],
+  "Fisherman": [
+    {
+      "en": "Diplo",
+      "it": "Carlo",
+      "pool": "pool_3"
+    },
+    {
+      "en": "Jaguar",
+      "it": "Filis",
+      "pool": "pool_3"
+    },
+    {
+      "en": "Duncan",
+      "it": "Baldo",
+      "pool": "pool_10"
+    },
+    {
+      "en": "Morgan",
+      "it": "Almiero",
+      "pool": "pool_10"
+    },
+    {
+      "en": "Fird",
+      "it": "Nino",
+      "pool": "pool_36"
+    },
+    {
+      "en": "Humfrey",
+      "it": "Romildo",
+      "pool": "pool_37"
+    }
+  ],
+  "Gentleman": [
+    {
+      "en": "Trenton",
+      "it": "Numa",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Enzo",
+      "it": "Fiorino",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Boyce",
+      "it": "Zino",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Dover",
+      "it": "Demaro",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Camus",
+      "it": "Stani",
+      "pool": "pool_33"
+    },
+    {
+      "en": "Kavan",
+      "it": "Lucino",
+      "pool": "pool_33"
+    }
+  ],
+  "Harlequin": [
+    {
+      "en": "Lincoln",
+      "it": "Franco",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Truman",
+      "it": "Sabino",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Herbert",
+      "it": "Armando",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Brant",
+      "it": "Onofrio",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Egil",
+      "it": "Rildo",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Surune",
+      "it": "Giobbe",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Aramis",
+      "it": "Lindo",
+      "pool": "pool_42"
+    },
+    {
+      "en": "Athos",
+      "it": "Vanio",
+      "pool": "pool_42"
+    }
+  ],
+  "Hiker": [
+    {
+      "en": "Hodgman",
+      "it": "Rudy",
+      "pool": "pool_2"
+    },
+    {
+      "en": "Saber",
+      "it": "Ray",
+      "pool": "pool_2"
+    },
+    {
+      "en": "Glen",
+      "it": "Glen",
+      "pool": "pool_9"
+    },
+    {
+      "en": "Tapioca",
+      "it": "Delisio",
+      "pool": "pool_9"
+    },
+    {
+      "en": "Jorge",
+      "it": "Romeo",
+      "pool": "pool_34"
+    },
+    {
+      "en": "Kemuel",
+      "it": "Genesio",
+      "pool": "pool_35"
+    }
+  ],
+  "Janitor": [
+    {
+      "en": "Marx",
+      "it": "Valdo",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Durbin",
+      "it": "Otello",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Ketmon",
+      "it": "Zanio",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Nida",
+      "it": "Almio",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Eric",
+      "it": "Adriano",
+      "pool": "pool_50"
+    },
+    {
+      "en": "Oscar",
+      "it": "Termino",
+      "pool": "pool_50"
+    }
+  ],
+  "Lady": [
+    {
+      "en": "Won",
+      "it": "Zeffira",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Peso",
+      "it": "Iolanda",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Sasha",
+      "it": "Elma",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Real",
+      "it": "Fedra",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Huitre",
+      "it": "Vilma",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Poisson",
+      "it": "Ernesta",
+      "pool": "pool_7"
+    }
+  ],
+  "Lass": [
+    {
+      "en": "Agneau",
+      "it": "Giorgia",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Crevett",
+      "it": "Tonia",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Jillian",
+      "it": "Consy",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Coin",
+      "it": "Miriam",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Huitres",
+      "it": "Maria",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Paulina",
+      "it": "Alfonsa",
+      "pool": "pool_7"
+    }
+  ],
+  "Maid": [
+    {
+      "en": "Kiley",
+      "it": "Toni",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Tanna",
+      "it": "Tella",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Teresa",
+      "it": "Tina",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Ceylon",
+      "it": "Uriana",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Cyanea",
+      "it": "Pierina",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Minerva",
+      "it": "Marisa",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Anguile",
+      "it": "Donata",
+      "pool": "pool_43"
+    },
+    {
+      "en": "Fesan",
+      "it": "Olfina",
+      "pool": "pool_43"
+    }
+  ],
+  "Nurse": [
+    {
+      "en": "Turtle",
+      "it": "Leonida",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Pella",
+      "it": "Anna",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Kikuri",
+      "it": "Marika",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Kushina",
+      "it": "Zelinda",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Tomatoe",
+      "it": "Olivia",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Panarat",
+      "it": "Moranda",
+      "pool": "pool_26"
+    },
+    {
+      "en": "Saisune",
+      "it": "Nilde",
+      "pool": "pool_26"
+    }
+  ],
+  "Nursery Aide": [
+    {
+      "en": "Roberta",
+      "it": "Fanny",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Faun",
+      "it": "Felisa",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Haniska",
+      "it": "Dania",
+      "pool": "pool_5"
+    },
+    {
+      "en": "March",
+      "it": "Lella",
+      "pool": "pool_15"
+    },
+    {
+      "en": "Hazel",
+      "it": "Tatiana",
+      "pool": "pool_16"
+    },
+    {
+      "en": "Polka",
+      "it": "Ciretta",
+      "pool": "pool_17"
+    },
+    {
+      "en": "Chachi",
+      "it": "Wilma",
+      "pool": "pool_45"
+    },
+    {
+      "en": "Evelyn",
+      "it": "Dona",
+      "pool": "pool_45"
+    }
+  ],
+  "Parasol Lady": [
+    {
+      "en": "Polo",
+      "it": "Licia",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Leone",
+      "it": "Loretta",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Scampi",
+      "it": "Nannina",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Cocome",
+      "it": "Leonia",
+      "pool": "pool_11"
+    },
+    {
+      "en": "Nu",
+      "it": "Milca",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Pomodi",
+      "it": "Rosetta",
+      "pool": "pool_11"
+    },
+    {
+      "en": "Hilary",
+      "it": "Severa",
+      "pool": "pool_38"
+    },
+    {
+      "en": "Vanna",
+      "it": "Umberta",
+      "pool": "pool_38"
+    }
+  ],
+  "Pilot": [
+    {
+      "en": "Florian",
+      "it": "Pinto",
+      "pool": "pool_25"
+    },
+    {
+      "en": "Phyl",
+      "it": "Rocco",
+      "pool": "pool_25"
+    },
+    {
+      "en": "Artemas",
+      "it": "Mingo",
+      "pool": "pool_52"
+    },
+    {
+      "en": "Chand",
+      "it": "Bardo",
+      "pool": "pool_52"
+    }
+  ],
+  "Pokéfan": [
+    {
+      "en": "Norm",
+      "it": "Rio",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Ormond",
+      "it": "Gigetto",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Kali",
+      "it": "Manuele",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Nerola",
+      "it": "Elisa",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Karelen",
+      "it": "Timotea",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Farna",
+      "it": "Lisetta",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Filippe",
+      "it": "Ideo",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Sergio",
+      "it": "Onesio",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Biijal",
+      "it": "Luigina",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Meryl",
+      "it": "Oris",
+      "pool": "pool_8"
+    }
+  ],
+  "Pokémon Breeder": [
+    {
+      "en": "Willy",
+      "it": "Gamede",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Timmy",
+      "it": "Rovildo",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Roanne",
+      "it": "Ormiste",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Quyen",
+      "it": "Emira",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Daniil",
+      "it": "Sosio",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Fedor",
+      "it": "Vettore",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Kathy",
+      "it": "Annita",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Sue",
+      "it": "Pisana",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Eoin",
+      "it": "Erennio",
+      "pool": "pool_27"
+    },
+    {
+      "en": "Manford",
+      "it": "Telmo",
+      "pool": "pool_27"
+    },
+    {
+      "en": "Janet",
+      "it": "Ella",
+      "pool": "pool_27"
+    },
+    {
+      "en": "Shawna",
+      "it": "Demia",
+      "pool": "pool_27"
+    }
+  ],
+  "Pokémon Ranger": [
+    {
+      "en": "Mouse",
+      "it": "Mondino",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Smokey",
+      "it": "Andrea",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Paula",
+      "it": "Veridia",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Terran",
+      "it": "Arge",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Skyblue",
+      "it": "Maudo",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Ivy",
+      "it": "Cesarea",
+      "pool": "pool_24"
+    }
+  ],
+  "Policeman": [
+    {
+      "en": "Bob",
+      "it": "Salvio",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Bobhiko",
+      "it": "Tino",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Bobjiro",
+      "it": "Dardo",
+      "pool": "pool_21"
+    },
+    {
+      "en": "Bobyosi",
+      "it": "Savio",
+      "pool": "pool_21"
+    },
+    {
+      "en": "Bobemon",
+      "it": "Nunzio",
+      "pool": "pool_49"
+    },
+    {
+      "en": "Bobnori",
+      "it": "Alessio",
+      "pool": "pool_49"
+    }
+  ],
+  "Preschooler": [
+    {
+      "en": "Oda",
+      "it": "Lollo",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Hide",
+      "it": "Ciccino",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Nobu",
+      "it": "Gino",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Tada",
+      "it": "Attilio",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Janice",
+      "it": "Silvana",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Dakota",
+      "it": "Potita",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Monroe",
+      "it": "Fiorina",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Hellen",
+      "it": "Eurosia",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Betty",
+      "it": "Francia",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Helen",
+      "it": "Italia",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Usef",
+      "it": "Carino",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Zaid",
+      "it": "Ireneo",
+      "pool": "pool_7"
+    }
+  ],
+  "Psychic": [
+    {
+      "en": "Boldbat",
+      "it": "Nappo",
+      "pool": "pool_28"
+    },
+    {
+      "en": "Khaan",
+      "it": "Delmino",
+      "pool": "pool_28"
+    },
+    {
+      "en": "Solongo",
+      "it": "Antonio",
+      "pool": "pool_28"
+    },
+    {
+      "en": "Longo",
+      "it": "Ervina",
+      "pool": "pool_28"
+    },
+    {
+      "en": "Sambala",
+      "it": "Mia",
+      "pool": "pool_28"
+    },
+    {
+      "en": "Zaya",
+      "it": "Ramona",
+      "pool": "pool_28"
+    }
+  ],
+  "Rich Boy": [
+    {
+      "en": "Pound",
+      "it": "Birillo",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Rupee",
+      "it": "Mino",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Dollar",
+      "it": "Maio",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Rutie",
+      "it": "Ponio",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Bertran",
+      "it": "Lauro",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Troy",
+      "it": "Amelio",
+      "pool": "pool_7"
+    }
+  ],
+  "Roughneck": [
+    {
+      "en": "Tiiu",
+      "it": "Rivo",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Atlas",
+      "it": "Sergio",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Calisto",
+      "it": "Niccolò",
+      "pool": "pool_4"
+    },
+    {
+      "en": "Calon",
+      "it": "Maurino",
+      "pool": "pool_12"
+    },
+    {
+      "en": "Oberon",
+      "it": "Fermo",
+      "pool": "pool_12"
+    },
+    {
+      "en": "Triton",
+      "it": "Reo",
+      "pool": "pool_12"
+    },
+    {
+      "en": "Ganymed",
+      "it": "Marrigo",
+      "pool": "pool_39"
+    },
+    {
+      "en": "Proteus",
+      "it": "Jago",
+      "pool": "pool_39"
+    }
+  ],
+  "School Kid": [
+    {
+      "en": "Egon",
+      "it": "Diego",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Ezra",
+      "it": "Brando",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Egbert",
+      "it": "Gigi",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Kevyn",
+      "it": "Calvino",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Hearts",
+      "it": "Mina",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Elise",
+      "it": "Rina",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Peaches",
+      "it": "Momò",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Plum",
+      "it": "Raniera",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Fritz",
+      "it": "Anzio",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Layton",
+      "it": "Ciro",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Percy",
+      "it": "Olisia",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Scout",
+      "it": "Alberta",
+      "pool": "pool_7"
+    }
+  ],
+  "Scientist": [
+    {
+      "en": "Charis",
+      "it": "Alidora",
+      "pool": "pool_27"
+    },
+    {
+      "en": "Therese",
+      "it": "Ellia",
+      "pool": "pool_27"
+    },
+    {
+      "en": "Spacey",
+      "it": "Lucinio",
+      "pool": "pool_27"
+    },
+    {
+      "en": "Shan",
+      "it": "Severo",
+      "pool": "pool_27"
+    },
+    {
+      "en": "Lotte",
+      "it": "Tazia",
+      "pool": "pool_26"
+    },
+    {
+      "en": "Stubs",
+      "it": "Ando",
+      "pool": "pool_26"
+    }
+  ],
+  "Socialite": [
+    {
+      "en": "Dione",
+      "it": "Zenaide",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Nerid",
+      "it": "Natalia",
+      "pool": "pool_6"
+    },
+    {
+      "en": "Ashley",
+      "it": "Nera",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Joice",
+      "it": "Neride",
+      "pool": "pool_24"
+    },
+    {
+      "en": "Aparna",
+      "it": "Parda",
+      "pool": "pool_33"
+    },
+    {
+      "en": "Saty",
+      "it": "Renata",
+      "pool": "pool_33"
+    }
+  ],
+  "Veteran": [
+    {
+      "en": "Colombo",
+      "it": "Gallo",
+      "pool": "pool_33"
+    },
+    {
+      "en": "Leron",
+      "it": "Lorello",
+      "pool": "pool_33"
+    },
+    {
+      "en": "Jeune",
+      "it": "Imma",
+      "pool": "pool_33"
+    },
+    {
+      "en": "Risha",
+      "it": "Tonita",
+      "pool": "pool_33"
+    },
+    {
+      "en": "Donta",
+      "it": "Orenzio",
+      "pool": "pool_30"
+    },
+    {
+      "en": "Ponta",
+      "it": "Ughetto",
+      "pool": "pool_30"
+    },
+    {
+      "en": "Ginger",
+      "it": "Doretta",
+      "pool": "pool_27"
+    },
+    {
+      "en": "Hecate",
+      "it": "Gorina",
+      "pool": "pool_27"
+    }
+  ],
+  "Waiter": [
+    {
+      "en": "Sawyer",
+      "it": "Stefano",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Abdul",
+      "it": "Abdul",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Vern",
+      "it": "Goro",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Karston",
+      "it": "Iader",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Lennart",
+      "it": "Attalo",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Gonyan",
+      "it": "Benetto",
+      "pool": "pool_22"
+    },
+    {
+      "en": "Hasan",
+      "it": "Florian",
+      "pool": "pool_20"
+    }
+  ],
+  "Waitress": [
+    {
+      "en": "Willow",
+      "it": "Isotta",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Chaonne",
+      "it": "Giusi",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Terra",
+      "it": "Leta",
+      "pool": "pool_23"
+    },
+    {
+      "en": "Ikaora",
+      "it": "Vanna",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Meena",
+      "it": "Rosa",
+      "pool": "pool_8"
+    },
+    {
+      "en": "Amber",
+      "it": "Lucina",
+      "pool": "pool_20"
+    },
+    {
+      "en": "Roe",
+      "it": "Divina",
+      "pool": "pool_22"
+    }
+  ],
+  "Worker": [
+    {
+      "en": "Rodger",
+      "it": "Alpo",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Fabian",
+      "it": "Orise",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Cimon",
+      "it": "Finuzzo",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Lew",
+      "it": "Melino",
+      "pool": "pool_5"
+    },
+    {
+      "en": "Antoin",
+      "it": "Remo",
+      "pool": "pool_18"
+    },
+    {
+      "en": "Rey",
+      "it": "Stenio",
+      "pool": "pool_18"
+    },
+    {
+      "en": "Earwin",
+      "it": "Bertino",
+      "pool": "pool_19"
+    },
+    {
+      "en": "Lamont",
+      "it": "Bigio",
+      "pool": "pool_19"
+    },
+    {
+      "en": "Roman",
+      "it": "Tonello",
+      "pool": "pool_46"
+    },
+    {
+      "en": "Valéry",
+      "it": "Magdalo",
+      "pool": "N/A"
+    },
+    {
+      "en": "Hayes",
+      "it": "Plavo",
+      "pool": "pool_47"
+    },
+    {
+      "en": "Quinn",
+      "it": "Donelio",
+      "pool": "pool_48"
+    }
+  ],
+  "Youngster": [
+    {
+      "en": "Joshua",
+      "it": "Joshua",
+      "pool": "pool_1"
+    },
+    {
+      "en": "London",
+      "it": "Tella",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Berry",
+      "it": "Mimì",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Smith",
+      "it": "Egerio",
+      "pool": "pool_1"
+    },
+    {
+      "en": "Sherman",
+      "it": "Cleto",
+      "pool": "pool_7"
+    },
+    {
+      "en": "Sill",
+      "it": "Fabio",
+      "pool": "pool_7"
+    }
+  ]
+}
